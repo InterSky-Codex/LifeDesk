@@ -275,7 +275,7 @@ As historical evidence from the Phase H5 release gate (not a new test execution 
 - **H5 Delivery Gate**: `PASS`.
 - **Local Release Candidate**: Approved for local verification.
 - **Production Deployment**: Not yet approved.
-- **InfinityFree Deployment Blocker**: Currently blocked because the observed InfinityFree hosting runtime runs PHP 8.3 while LifeDesk requires PHP `>= 8.5` (see `docs/deployment-blocker-infinityfree.md`).
+- **InfinityFree Deployment Blocker**: Currently blocked because the observed InfinityFree hosting runtime runs PHP 8.3 while LifeDesk requires PHP `>= 8.5`.
 
 ---
 

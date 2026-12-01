@@ -12,6 +12,9 @@
 /.brud/
 /LIFEDESK_MASTER_PROMPT.md
 
+# Keep the detailed hosting audit local.
+/docs/deployment-blocker-infinityfree.md
+
 # Runtime data and generated files
 /.phpunit.cache/
 /bootstrap/cache/
