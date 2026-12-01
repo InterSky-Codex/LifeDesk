@@ -1,0 +1,57 @@
+# Composer dependencies
+/vendor/
+
+# Environment files. Only safe templates may be committed.
+/.env
+/.env.*
+!/.env.example
+!/.env.testing.example
+
+# Local agent data and prompts
+/.agents/
+/.brud/
+/LIFEDESK_MASTER_PROMPT.md
+
+# Runtime data and generated files
+/.phpunit.cache/
+/bootstrap/cache/
+/node_modules/
+/coverage/
+/cache/
+/.cache/
+/tmp/
+/temp/
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/storage/sessions/
+/storage/cache/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+
+# Database exports and local databases
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.dump
+
+# Logs, temporary files, IDE and OS artifacts
+*.log
+*.tmp
+*.temp
+*.swp
+*.session
+*.sess
+*.bak
+*.old
+*.orig
+*.rej
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
